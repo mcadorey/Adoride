@@ -3,7 +3,7 @@
 
 Branding & Business Ideas with AI for Ghanaian businesses.
 
-Adoride helps anyone start from zero — and helps companies scale to become No.1.
+Adoride helps anyone start from zero and helps companies scale to become No.1.
 
 ---
 
@@ -18,7 +18,7 @@ Adoride helps anyone start from zero — and helps companies scale to become No.
 Proves Adoride can test language.
 Focus: Twi — Meaning / Real Twi / Tone.
 
-### 2. Adoride AI Rating — IN PROGRESS
+### 2. Adoride AI Rating 
 Which FREE AI is best for building a business From Zero to Top?
 
 We test free AI on a top-company level problem: Building a Ghanaian logistics brand from zero to beat DHL and Bolt, and expand to Nigeria and Côte d'Ivoire.
